@@ -1,0 +1,21 @@
+/* Ek webpage banao jisme:
+- College name.
+- College ke baare mein paragraph.
+- Background color.
+- Heading center aligned.
+- Paragraph bold nahi hona chahiye.
+- Letter spacing aur line height use karo.
+ */
+
+ body{
+    background-color: brown;
+ }
+
+ h1{
+    text-align: center;
+ }
+ p{
+    font-weight: bold;
+    letter-spacing: normal;
+    line-height: 225%;
+ }

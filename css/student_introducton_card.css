@@ -1,0 +1,17 @@
+/* - Tumhara naam heading mein ho.
+- Apne baare mein paragraph likho.
+- Background color lightblue.
+- Heading center mein ho.
+- Paragraph ka font size 20px.
+- Heading ka color darkblue. */
+
+body{
+    color: lightblue;
+}
+h1{
+    text-align: center;
+    color: lightblue;
+}
+p{
+    font-size: 20px;
+}

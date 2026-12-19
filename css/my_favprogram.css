@@ -1,0 +1,12 @@
+/* <!-- Q14. Mini Project – My Favourite Programming Languages
+
+Ek webpage banao jisme:
+- Heading: My Favourite Programming Languages.
+- Java, Python, C++, JavaScript ki list.
+- Har language ka alag text color.
+- Background color lightgray.
+- Heading underline honi chahiye. --> */
+
+body{
+    background-color: lightgray;
+}

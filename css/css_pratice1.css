@@ -1,0 +1,83 @@
+/* Q1. Ek HTML page banao jisme:
+- Heading: My First CSS Page
+- Heading ka color blue ho.
+- Paragraph ka color green ho.
+- Background color lightgray ho. */
+
+h1
+{
+    color: blue;
+}
+p{
+    color: green;
+}
+h1{
+    background-color: lightblue;
+}
+/* Ek webpage banao jisme 3 headings hon:
+- First heading red.
+- Second heading blue.
+- Third heading orange. */
+h1{
+    color: red;
+
+}
+h2{
+    color:blue ;
+    
+}
+/* Q3. Ek paragraph banao:
+- Font size 20px.
+- Font weight bold.
+- Text align center. */
+
+
+
+p{
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Q5. Internal CSS use karke:
+- H1 ka color purple.
+- P ka color brown.
+- Body ka background yellow. */
+
+h1{
+    color:purple ;
+}
+p{
+    color: brown;
+}
+body{
+    background-color: yellow;
+}
+/* Q7. Ek webpage banao jisme:
+- Background color black.
+- Heading white.
+- Paragraph yellow. */
+
+body{
+background-color: black;
+}
+h1,h2{
+    color: white;
+}
+p{
+   color: yellow;
+}
+/* RGB values use karke:
+- Red color ki heading.
+- Green color ka paragraph.
+- Blue background. */
+
+h1,h2{
+    color: rgb(255  0  0);
+}
+p{
+    color: rgb(0 255  0);
+}
+body{
+    color: rgb(0 0 255);
+}
