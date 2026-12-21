@@ -1,0 +1,50 @@
+/* 	Universal Selector से सभी elements का color Blue करो।	5 min
+2	Element Selector से H1 Red और P Green करो।	5 min
+3	ID Selector से तीन headings को अलग-अलग colors दो।	10 min
+4	Class Selector से 5 paragraphs में से 3 का color बदलो।	10 min */
+
+/* *{
+    color: blue;
+}
+h1{
+    color: red;
+}
+p{
+    color: green;
+}
+
+#yadav{
+    color: black;
+
+}
+.babbu{
+    color: black;
+}
+.SAMkefn{
+    color: aqua;
+} */
+
+
+/* 5	Descendant Selector से Div के अंदर सभी paragraphs Red करो।	7 min
+6	Child Selector से केवल Direct Child Paragraph को Blue करो।	7 min
+7	Adjacent Sibling से H1 के तुरंत बाद वाले P को Green करो।	7 min
+8	General Sibling से H1 के बाद आने वाले सभी P को Orange करो।	7 min
+9	Descendant और Child Selector में अंतर दिखाने वाला webpage बनाओ।	7 min */
+/* /* div p {
+    color: red;
+} */
+/* h1 + p {
+    color: blue;
+
+}
+h1 ~ p {
+    color: pink;
+} */ 
+
+/* 0	Text Input का background Yellow करो।	3 min
+11	Password Input का background Pink करो।	3 min
+12	Email Input का background Green करो।	3 min
+13	Submit Button का background Orange करो।	3 min
+14	सभी Input जिनमें type attribute मौजूद है, उन्हें border दो।	3 min */
+
+

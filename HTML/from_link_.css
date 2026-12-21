@@ -1,0 +1,19 @@
+/* Q.No.	Practice Question	Time
+10	Text Input का background Yellow करो।	3 min
+11	Password Input का background Pink करो।	3 min
+12	Email Input का background Green करो।	3 min
+13	Submit Button का background Orange करो।	3 min
+14	सभी Input जिनमें type attribute मौजूद है, उन्हें border दो।	3 min */
+
+input[type=text]{
+    background-color: yellow;
+}
+input[typr=password]{
+    background-color: pink;
+}
+input[type=email]{
+    background-color: green;
+}
+button{
+    background-color: orange;
+}
