@@ -38,7 +38,7 @@ specific. :
 - #mainContent
 - .main
 - div .main */
-
+/* 
 button:hover{
     color: blue;
     background-color: yellow;
@@ -53,4 +53,4 @@ h1::first-letter{
     color: red;
 .yes:checked +label {
     color: darkgreen;
-}
+} */

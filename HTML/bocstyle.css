@@ -1,0 +1,62 @@
+/* Question 1: Student Card
+- Ek student card banao.
+- Width: 300px
+- Height: 200px
+- Border: 2px solid black
+- Border-radius: 15px
+- Padding: 20px
+- Margin: 30px */
+/* 
+div{
+    width: 300px;
+    height: 200px;
+    Border: 2px solid black;
+    Border-radius: 15px;
+    Padding: 20px;
+     Margin: 30px;
+     background-color : red;
+
+} */
+
+/* Question 3: Box Model
+- 3 div boxes banao.
+- Har box ki height aur width alag rakho.
+- Padding aur margin change karo.
+- Observe karo ki boxes ke size mein kya difference aata hai. */
+/* 
+#Amit{
+    height: 200px;
+    width: 300px;
+    padding: 20%;
+    margin: 10%;
+    background-color: blue;
+}
+#yadav{
+    height: 100px;
+    width: 200px;
+    padding: 30%;
+    margin: 20%;
+    background-color: rgb(236, 229, 212);
+}
+#sp{
+    height: 400px;
+    width: 500px;
+    padding: 50px;
+    margin: 30%;
+    background-color: rgb(255, 0, 17);
+} */
+
+/* Requirements:
+- Sabhi links ek hi line mein hone chahiye.
+- display property use karni hai.
+- Har link mein padding deni hai.
+- Links ke beech margin dena hai. */
+
+nav{
+    height: 100px;
+    width: 200px;
+    padding: 30%;
+    margin: 20%;
+    background-color: rgb(255, 0, 17);
+
+}
